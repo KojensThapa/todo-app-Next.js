@@ -1,4 +1,4 @@
-// app/layout.js
+// This is layout section
 import "./globals.css";
 
 export const metadata = {
